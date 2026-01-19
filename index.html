@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sprite Sheet Video Player</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts for a premium look -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="video-container">
+      <video id="main-video" src="assets/video.webm"></video>
+
+      <div class="controls">
+        <button id="play-pause-btn" class="control-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" height="24" width="24">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+        </button>
+
+        <div class="seek-bar-container" id="seek-bar-container">
+          <div class="seek-bar" id="seek-bar">
+            <div class="fill" id="seek-fill"></div>
+          </div>
+
+          <!-- Tooltip for sprite preview -->
+          <div class="preview-tooltip" id="preview-tooltip">
+            <div class="preview-time" id="preview-time">00:00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
